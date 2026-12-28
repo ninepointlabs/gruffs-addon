@@ -1,0 +1,28 @@
+## Interface: 16001
+## Title: Gruff's Addon
+## Notes: The do-everything Warrior companion for WoW Forever: spec-aware Arms, Fury and Protection rotation help, a Warrior bar (Battle Shout with live status, stance-dance Strike, Interrupt/Defensive buttons, Stance/Rage hint), a movable Rage bar with reactive Overpower/Revenge/Execute alerts, a consumables bar (food, buff food, rage and healing potions, healthstones, bandages, elixirs, MH/OH sharpening stones and weightstones), macros, cooldowns, leveling milestones and reminders.
+## Author: Nine Point Labs
+## Version: @project-version@
+## X-Website: https://github.com/ninepointlabs/gruffs-addon
+## Category: Class
+## IconTexture: Interface\Icons\Ability_Warrior_SavageBlow
+## AddonCompartmentFunc: GruffsAddon_OnCompartmentClick
+## SavedVariables: GruffsAddonDB
+## SavedVariablesPerCharacter: GruffsAddonCharDB
+
+Core\Init.lua
+Core\Spec.lua
+Core\DB.lua
+Core\DualSpec.lua
+Modules\Auras.lua
+Modules\Warrior.lua
+Modules\Consumables.lua
+Modules\Rotation.lua
+Modules\Reminders.lua
+UI\Widgets.lua
+UI\WarriorBar.lua
+UI\ConsumablesBar.lua
+UI\Hud.lua
+UI\Minimap.lua
+UI\Main.lua
+Core\Boot.lua

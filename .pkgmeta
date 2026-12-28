@@ -1,0 +1,8 @@
+package-as: GruffsAddon
+enable-nolib-creation: no
+ignore:
+  - .git
+  - .github
+  - tests
+  - tools
+  - README.md
